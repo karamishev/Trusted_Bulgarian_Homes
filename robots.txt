@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PLACEHOLDER: update the domain when it is registered
+Sitemap: https://www.trustedbulgarianhomes.co.uk/sitemap.xml
